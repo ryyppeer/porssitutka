@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-30T14:09:05.604872+00:00",
+  "updated_at": "2026-12-30T15:05:02.387889+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7393.4,
-      "change": -25.5703,
-      "change_percent": -0.34,
+      "price": 7389.08,
+      "change": -4.3198,
+      "change_percent": -0.06,
       "currency": "pistetta"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
-      "price": 24936.33,
-      "change": -154.3008,
-      "change_percent": -0.61,
+      "price": 24958.73,
+      "change": 22.3965,
+      "change_percent": 0.09,
       "currency": "pistetta"
     },
     {
       "symbol": "^OMXH25",
       "name": "OMX Helsinki 25",
-      "price": 6294.33,
-      "change": 1.123,
-      "change_percent": 0.02,
+      "price": 6297.31,
+      "change": 4.0952,
+      "change_percent": 0.07,
       "currency": "pistetta"
     },
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 48752.76,
-      "change": 719.6836,
-      "change_percent": 1.5,
+      "price": 49057.92,
+      "change": 1024.8438,
+      "change_percent": 2.13,
       "currency": "USD"
     }
   ],
@@ -39,9 +39,9 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
-      "price": 140.11,
-      "change": -1.74,
-      "change_percent": -1.23,
+      "price": 138.73,
+      "change": -1.3824,
+      "change_percent": -0.99,
       "currency": "USD",
       "news": [
         {
@@ -71,9 +71,9 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "exchange": "NASDAQ",
-      "price": 461.84,
-      "change": -1.89,
-      "change_percent": -0.41,
+      "price": 464.7,
+      "change": 2.86,
+      "change_percent": 0.62,
       "currency": "USD",
       "news": [
         {
@@ -103,17 +103,17 @@
       "symbol": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
-      "price": 343.4,
-      "change": -0.36,
-      "change_percent": -0.1,
+      "price": 342.26,
+      "change": -1.145,
+      "change_percent": -0.33,
       "currency": "USD",
       "news": [
         {
-          "title": "Apple Inc. (AAPL) stock price, news, quote and history",
+          "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5",
-          "published": "28.12.2026 06:03 UTC",
-          "source": "Yahoo Finance UK"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5",
+          "published": "28.12.2026 20:49 UTC",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Apple(AAPL) Stock Price Today | Quotes & News",
@@ -135,8 +135,8 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
-      "price": 273.99,
-      "change": -0.05,
+      "price": 273.93,
+      "change": -0.06,
       "change_percent": -0.02,
       "currency": "USD",
       "news": [
@@ -167,9 +167,9 @@
       "symbol": "GOOGL",
       "name": "Alphabet",
       "exchange": "NASDAQ",
-      "price": 285.55,
-      "change": -4.61,
-      "change_percent": -1.59,
+      "price": 283.62,
+      "change": -1.93,
+      "change_percent": -0.68,
       "currency": "USD",
       "news": [
         {
@@ -199,9 +199,9 @@
       "symbol": "IREN",
       "name": "IREN",
       "exchange": "NASDAQ",
-      "price": 14.12,
-      "change": 0.15,
-      "change_percent": 1.07,
+      "price": 13.92,
+      "change": -0.198,
+      "change_percent": -1.4,
       "currency": "USD",
       "news": [
         {
@@ -231,9 +231,9 @@
       "symbol": "ANT",
       "name": "Anthropic",
       "exchange": "NASDAQ",
-      "price": 150.34,
-      "change": -3.82,
-      "change_percent": -2.48,
+      "price": 153.49,
+      "change": 3.15,
+      "change_percent": 2.1,
       "currency": "USD",
       "news": [
         {
@@ -244,18 +244,18 @@
           "source": "Nasdaq"
         },
         {
-          "title": "Anthropic Stock Is Down 11% in 2 Days, and Michael Burry Says a Short “Is Getting Close”",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk9tQVpxN1ZhdFJZVE8yZTBzOXl5WkJMWEZWSVh2YVZaMG5wVDdrTnpvaHFBSmIxRWtnci1FLXZBZHU4YnZIM1pCRGphWU5Ha1pvYlk2WUVOODd3SElIWFBRUGxDYjg5UG5IODUwV2JHVnhFQmpNR3ZoMUpiUGlpZ0lyb3c2bHpUM1JCaGtZeDRlY0U1?oc=5",
-          "published": "23.12.2026 14:22 UTC",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
           "published": "23.12.2026 18:10 UTC",
           "source": "Investor's Business Daily"
+        },
+        {
+          "title": "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjEtU3lUR0NZMmFwMXc5bFd1S2Jna2NkV0ROcU5WSDhTRGdRM0V3QmlfTS1BdnRaTmhibFpraV9yVUhtYW1Ga3NTT0NoQlUzWVRxMTRkSFBlNExwTmJLZEpzOXc5dXpmTV9yc3ZIU2tWa3FoRC1fTmx4U3FDY2pMOEdZNTdlTllYZUxzbGtGZV94UlJPQ3pWQU9lNkkwS0U?oc=5",
+          "published": "24.12.2026 12:56 UTC",
+          "source": "Yahoo Finance"
         }
       ]
     },
@@ -263,9 +263,9 @@
       "symbol": "NDA-FI.HE",
       "name": "Nordea",
       "exchange": "Nasdaq Helsinki",
-      "price": 16.17,
-      "change": -0.045,
-      "change_percent": -0.28,
+      "price": 16.2,
+      "change": -0.02,
+      "change_percent": -0.12,
       "currency": "EUR",
       "news": [
         {
@@ -281,9 +281,9 @@
       "symbol": "HAFNI.OL",
       "name": "Hafnia",
       "exchange": "Oslo Børs",
-      "price": 90.85,
-      "change": 0.8,
-      "change_percent": 0.89,
+      "price": 92.05,
+      "change": 2.0,
+      "change_percent": 2.22,
       "currency": "NOK",
       "news": [
         {
@@ -313,9 +313,9 @@
       "symbol": "GLXY",
       "name": "Galaxy Digital",
       "exchange": "NASDAQ",
-      "price": 9.98,
-      "change": -0.67,
-      "change_percent": -6.29,
+      "price": 9.71,
+      "change": -0.2699,
+      "change_percent": -2.7,
       "currency": "USD",
       "news": [
         {
