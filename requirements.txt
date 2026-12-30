@@ -1,4 +1,6 @@
 yfinance>=0.2.50,<2
-feedparser>=6.0,<7
+feedparser>=6,<7
 requests>=2.31,<3
 deep-translator>=1.11,<2
+trafilatura>=1.12,<3
+googlenewsdecoder>=0.1.7,<1
