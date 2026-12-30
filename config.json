@@ -1,0 +1,72 @@
+{
+  "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "exchange": "NASDAQ"
+    },
+    {
+      "symbol": "NDA-FI.HE",
+      "name": "Nordea",
+      "exchange": "Nasdaq Helsinki"
+    },
+    {
+      "symbol": "HAFNI.OL",
+      "name": "Hafnia",
+      "exchange": "Oslo Børs"
+    },
+    {
+      "symbol": "GLXY",
+      "name": "Galaxy Digital",
+      "exchange": "NASDAQ"
+    }
+  ],
+  "indices": [
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "Nasdaq Composite"
+    },
+    {
+      "symbol": "^OMXH25",
+      "name": "OMX Helsinki 25"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin"
+    }
+  ]
+}
