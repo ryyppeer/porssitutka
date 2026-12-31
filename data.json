@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:55:05.861849+00:00",
+  "updated_at": "2026-12-31T07:32:05.003680+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -13,7 +13,7 @@
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "price": 24729.82,
-      "change": -206.5117,
+      "change": -206.5098,
       "change_percent": -0.83,
       "currency": "pistetta"
     },
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49578.32,
-      "change": 1545.2422,
-      "change_percent": 3.22,
+      "price": 51127.03,
+      "change": 1188.8281,
+      "change_percent": 2.38,
       "currency": "USD"
     }
   ],
@@ -77,25 +77,25 @@
       "currency": "USD",
       "news": [
         {
-          "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
+          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "29.12.2026 20:10 UTC",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "MSFT Stock Quote Price and Forecast",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQX3dUSG5UYjhqVm1nRmNzS2pFY0VvMjFRVlQ0WWk0RzFlM2NQZ1lnR2M0b1JKOUlFRU1KZTllYnJfODBUd0RKQ0FzT2o2SmFJ?oc=5",
-          "published": "28.12.2026 21:18 UTC",
-          "source": "CNN"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5",
+          "published": "24.12.2026 21:45 UTC",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Microsoft (MSFT) Stock Quotes, Company News And Chart Analysis",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWhxeXNoQ3Riem4wdDhaZzA0SjA4bU1IVllkcEV4Y1V1eUFpTTV4Vllfb1VnSnBQV3k4VnBuUzlWb0dURDZ3V2pyQm83cUtuWU9FaFpSZEd0T1FQczZlNllPSFJVcUFKb1EyYUZVRW43UE9aMk1iOUtuOGc2UTk1QjA2QkFhXzh1YWhTSEF0ZW82LTdickFSY2ROeGIwelVjRHJqRA?oc=5",
-          "published": "24.12.2026 17:34 UTC",
+          "published": "30.12.2026 17:38 UTC",
           "source": "Investor's Business Daily"
+        },
+        {
+          "title": "Microsoft Stock Hits Seven-Week Low: Is a Bigger Drop Coming?",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNUlzT3liQ3N6bGx5RjJsLU5mNk5LdUFCVE8tNk1HMzBCbVlZa0F3Rzg5S3VSZjF5UlVLN2xSYXFqbS1ZX0oyS3BsbUVKOVliTXEzYVRsZTk2ZFk3bFpOc1ZXNGk3ckUtTkc5RGF3?oc=5",
+          "published": "26.12.2026 15:13 UTC",
+          "source": "BeInCrypto"
         }
       ]
     },
@@ -155,11 +155,11 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Amazon.com (AMZN) Stock Price, Quote, News & History",
+          "title": "Amazon(AMZN) Stock Price Today | Quotes & News",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SZjlqbmRvNXg3eTVHUjNjRDl1SkQwd3hVdUptWWE5dEJkUDFaXzgwNWxUZ3gwU0ZwN3YyLW9ERGhzRUNUem9VUDRNbw?oc=5",
-          "published": "28.12.2026 08:00 UTC",
-          "source": "Benzinga"
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVmhRVjdvU1VjOUVnU3hFbEtuZlp3RE9hQTZYZkJzazk5ZlU1dWFIbDlkR1pNRFdCZ2JLR0JUU0dhQWdBNWxDOGZGN2dndkRLdHZRdHVWdEJ1Z20zNHczOFljTlJ0ckVZSEswVzBmQU9uR3NzaTNhejlhdVZxaUlnZlA3bnNEU2lZZmRJeERyNW1XN3lSRlQ3SFo2VFdpMHFlNmswRXUzaVhwZm9lQVpNVlBWR3BpY0VUTGY3TXE2dlpUS2NIRElySjk0amVmb3ROcHVDWERteS1mWC1sTld5QlpYN1VsM2VrZEF2Z1JiVmhSOGE0RVBJS1IzSlptcXZNbGsyMXVic2E5aWdHTWFpS0I2ZVdUZFQwTUZ6LWVVOEF5STJnYnA5Z1RReGszU200V0E4?oc=5",
+          "published": "30.12.2026 20:03 UTC",
+          "source": "Moomoo"
         }
       ]
     },
@@ -205,11 +205,18 @@
       "currency": "USD",
       "news": [
         {
-          "title": "IREN Limited (IREN) stock price, news, quote and history",
+          "title": "IREN Stock Quote Price and Forecast",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMcnRxYjFYeDlfdUtNb2xvdmx5WGtMUDNaVjFQN0ktXzQ5YWNXVERPVWNRMUhxNjBpcTFuSkxVOHNyM0lkME9MNUVvRHh4bEx2ZWc?oc=5",
-          "published": "30.12.2026 13:35 UTC",
-          "source": "Yahoo Finance Singapore"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdDVXV1JwY0tfU2Rwajd5dWdoUFNQYWUzbGhtTDlwWnFOMGI5Q3dMT2xkZUx1a1c3QzhsMmNfQUZQX1ozYWp5T3FkOGlBMDlf?oc=5",
+          "published": "30.12.2026 06:24 UTC",
+          "source": "CNN"
+        },
+        {
+          "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUVOd0lLVHJiemVEcG16Y0xJYUV2ajNwVG9TX0xQc3BBRElGMHVhNlExS1gybEtnd0tqSzVWeFBydkxwcEFtUUZraC1ZSGNUVW9seTdMenh1YkVyUFJQaTUydUtudTA2WkVFSnFvYnBmeFZvYUVPaGVHOU5CQWpLc0pGZ1ZIX2lZOEpYMFdXVUI3cnhNQVZHYQ?oc=5",
+          "published": "25.12.2026 11:41 UTC",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Will Iren Ever Return to Its All-Time High?",
@@ -217,13 +224,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc012Q09xOEdZcTdPSDJYemlWbkMxTXlfcjZRSi05Tm1ILTIyZ2tNbDZfaThtWldxWDVJY0lIam9kOFBWZ3F5SHVKVDNfb3B6d0hhaEVMckh0d1ZoWnFERGNTSGVhblZOUU5IY2xhbUtia2NtWjNyeEh5RHNDQURfQUlXd3M0czVGX2lkQ0hn?oc=5",
           "published": "29.12.2026 02:30 UTC",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Why Is IREN Stock Surging Thursday?",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0lvZWJaZDRWc3NBV0RoMExCcnBHMWhmcTNGM3NUOXBDcFlOUHFVMWNBY0hPMjVWNG4tR0dOdUsyMm4zbnBvVUZYalJtSW1oOEpYVFozMlJGSnEzVkVrUXFfam9SY2VsRjRsRGdNdWN3NGhWOVQ5d3RUbGtHX3NJM1JUMUdrSTdPd1k5TkV5S3J2cjR4QmtqNGdIUnV1UQ?oc=5",
-          "published": "24.12.2026 15:45 UTC",
-          "source": "Benzinga"
         }
       ]
     },
@@ -251,10 +251,10 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
+          "title": "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
-          "published": "28.12.2026 15:44 UTC",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjEtU3lUR0NZMmFwMXc5bFd1S2Jna2NkV0ROcU5WSDhTRGdRM0V3QmlfTS1BdnRaTmhibFpraV9yVUhtYW1Ga3NTT0NoQlUzWVRxMTRkSFBlNExwTmJLZEpzOXc5dXpmTV9yc3ZIU2tWa3FoRC1fTmx4U3FDY2pMOEdZNTdlTllYZUxzbGtGZV94UlJPQ3pWQU9lNkkwS0U?oc=5",
+          "published": "24.12.2026 12:56 UTC",
           "source": "Yahoo Finance"
         }
       ]
@@ -288,9 +288,9 @@
       "symbol": "HAFNI.OL",
       "name": "Hafnia",
       "exchange": "Oslo Børs",
-      "price": 92.35,
-      "change": 2.3,
-      "change_percent": 2.55,
+      "price": 90.05,
+      "change": 3.0,
+      "change_percent": 3.45,
       "currency": "NOK",
       "news": [
         {
@@ -299,13 +299,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNGVERFlOZGpIcmpnTDloR1pNTnF3bnJiODVPa1I2akFlTkpVTUtsbHdfWkwzZ1ptU2hKT1laWTdDOGpaRVZ5ZXdpenVMbWNWUUVMSFZFbjdGSTRuRFpKZjN2Y3FrYTlwY0RyZ2VB?oc=5",
           "published": "26.12.2026 08:00 UTC",
           "source": "Simply Wall St"
-        },
-        {
-          "title": "HAFN: SEC Form 6-K filed by Hafnia Limited",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmpyTi16cnY1VjVlZ3VScW9wNEp2SUNvanFWbnZKanl6ZDZNVFJpcmFsczlON3lULTJlNTlxZWtXLWt3aUh4TlhFb004ZDUzX2ZUelJZWHNCbTY5X3BIY0l0aGZUa2daZHMzVzk0dUxFTEVaazNpVGxVLU9tS1lyakFSOVN2QQ?oc=5",
-          "published": "29.12.2026 11:34 UTC",
-          "source": "Quantisnow"
         },
         {
           "title": "Hafnia Ltd Sets 2027 Financial Reporting Dates | HAFN SEC Filing - Form 6-K",
@@ -333,18 +326,18 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Why Is Galaxy Digital Stock Falling Monday?",
+          "title": "Why Is Galaxy Digital Stock Falling on Wednesday?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVi12UENDRndUbUJxTm9WZ2I2YXpMaEtJeWlXVEotbGFJRmtmNllST2hpYjNZZmlZbWp6bUlLb0gzRjFfU1FPY2xWTGM3ZXFXV0ZzMENfZU8xZVc5ZVlQX0N2cEhzR0duaVdnYUttU0d3UWNjVUg0S0NIRjRMc3lTUWJwU3c4ajd5OFZhUHMxdFh6VjZLR1NrWXFtcFdDbDNwUE01NlFn?oc=5",
-          "published": "28.12.2026 13:56 UTC",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk9VZlRRT1lVa0l1SlJBaFBJTHNhM29wLUJtbm9FdzdKeVN0MHhfNWw4dWFRREJ1MHRvNjdLS3FPaVBvTDNhUVp4a1A5dHhrS05nUXlKTFdSYlE2QUdkaE05aHdQN1NYVGZzcDh6TzB4TGJsY0ZFRkJiZzlVeF9Kb0hjZnNfR1A2MEpLX2Y4Zjlyd0Z1R2YwYjFDeEt0Vnc2RHdQYUpzMmhaM09wQnc?oc=5",
+          "published": "30.12.2026 18:40 UTC",
           "source": "Benzinga"
         },
         {
-          "title": "GLXY 261231 5.00P (GLXY261231P5000) Stock Options Chain | Quotes & News",
+          "title": "Why Is Galaxy Digital Stock Falling Monday?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LRUpiT1NDZFZKY0hpMnVneTUwZXdqV1BETGJrMWpzSjN1MldjZndMazBqV25xSWpkU3V2TGIxQWxHY1BPa3JfWDRvT3d1ZW5MYlVrOGp2SmNJSHVQeWc?oc=5",
-          "published": "27.12.2026 08:15 UTC",
-          "source": "Moomoo"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUM2WHF4LXpISzFRSndFdlktOTBXSnNpc3d0WHB2MnlJeEd0bzhlekgwdnhxYlpteDRYalNPeFhkMGVxTDdDSXdDOW0xejlOMVVvRTY1VUJEdmhSTFMwajZod3FXNTNJVTdjVGJpV2EyTmh1NzBKRWtfSWZZU2FLQWVOMHJRZFZQWUhuR2I4OXo4emVXb0N6ZnRCaWZVTU9CN0Rz?oc=5",
+          "published": "28.12.2026 13:56 UTC",
+          "source": "TradingView"
         }
       ]
     }
