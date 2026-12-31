@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:32:05.003680+00:00",
+  "updated_at": "2026-12-31T11:00:43.451378+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 51127.03,
-      "change": 1188.8281,
-      "change_percent": 2.38,
+      "price": 50805.02,
+      "change": 866.8164,
+      "change_percent": 1.74,
       "currency": "USD"
     }
   ],
@@ -45,10 +45,10 @@
       "currency": "USD",
       "news": [
         {
-          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+          "title": "META_TITLE_QUOTE",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
-          "published": "27.12.2026 23:30 UTC",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+          "published": "30.12.2026 15:03 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -77,17 +77,17 @@
       "currency": "USD",
       "news": [
         {
-          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+          "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5",
-          "published": "24.12.2026 21:45 UTC",
-          "source": "Yahoo Finance"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
+          "published": "30.12.2026 06:48 UTC",
+          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Microsoft (MSFT) Stock Quotes, Company News And Chart Analysis",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWhxeXNoQ3Riem4wdDhaZzA0SjA4bU1IVllkcEV4Y1V1eUFpTTV4Vllfb1VnSnBQV3k4VnBuUzlWb0dURDZ3V2pyQm83cUtuWU9FaFpSZEd0T1FQczZlNllPSFJVcUFKb1EyYUZVRW43UE9aMk1iOUtuOGc2UTk1QjA2QkFhXzh1YWhTSEF0ZW82LTdickFSY2ROeGIwelVjRHJqRA?oc=5",
-          "published": "30.12.2026 17:38 UTC",
+          "published": "24.12.2026 17:34 UTC",
           "source": "Investor's Business Daily"
         },
         {
@@ -109,18 +109,18 @@
       "currency": "USD",
       "news": [
         {
-          "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+          "title": "Apple Inc. (AAPL) stock price, news, quote and history",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5",
-          "published": "28.12.2026 20:49 UTC",
-          "source": "Yahoo Finance"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUxLdFVNSjJfVjFOUm9UYmFBYUVBRmV5Q3FJU3lfblNtbVNvZjI4N1hEdlVtTnBMYWRCMi0wUTVTUGdxMUhDb0plLWlmcWdqMEE?oc=5",
+          "published": "29.12.2026 04:11 UTC",
+          "source": "Yahoo Finance Singapore"
         },
         {
-          "title": "Apple Stock Price Forecast. Should You Buy AAPL?",
+          "title": "Apple Inc. $AAPL Stock Holdings Boosted by 49 Wealth Management LLC",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VbENZRW0tMHdrVVp0RTNab2E1c05HeC1Ca3EzUmw2bHp0NGJzMG9RNG9kQ0FxaFlSU2wzbzJoR3JKQmZtbjVBUQ?oc=5",
-          "published": "28.12.2026 08:00 UTC",
-          "source": "StockInvest.us"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFNEdU9Ybl9QeWVyem1YZDNMTTFUdjN6aDNSZjUxbGx4WXU0RU9vQ2t0T1JlekhkWGd6ZmI3NTdPcTBmTmJPdTllWTV6cExYMnVUd2YyRXBVaTNfT0I3SEtKQUkyUlFWSWFBQlR0TG80MDdiM2ppQW9SNUU3VmVfeWFYd2dIZHgzVzJhY3EwdlM2QmJhMlc3bXkwTXhYU2syWFdtYjhB?oc=5",
+          "published": "29.12.2026 01:19 UTC",
+          "source": "InsuranceNewsNet"
         },
         {
           "title": "Apple: Tactical Short, Long-Term Hold (NASDAQ:AAPL)",
@@ -208,7 +208,7 @@
           "title": "IREN Stock Quote Price and Forecast",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdDVXV1JwY0tfU2Rwajd5dWdoUFNQYWUzbGhtTDlwWnFOMGI5Q3dMT2xkZUx1a1c3QzhsMmNfQUZQX1ozYWp5T3FkOGlBMDlf?oc=5",
-          "published": "30.12.2026 06:24 UTC",
+          "published": "31.12.2026 08:37 UTC",
           "source": "CNN"
         },
         {
@@ -251,10 +251,10 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
+          "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjEtU3lUR0NZMmFwMXc5bFd1S2Jna2NkV0ROcU5WSDhTRGdRM0V3QmlfTS1BdnRaTmhibFpraV9yVUhtYW1Ga3NTT0NoQlUzWVRxMTRkSFBlNExwTmJLZEpzOXc5dXpmTV9yc3ZIU2tWa3FoRC1fTmx4U3FDY2pMOEdZNTdlTllYZUxzbGtGZV94UlJPQ3pWQU9lNkkwS0U?oc=5",
-          "published": "24.12.2026 12:56 UTC",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
+          "published": "28.12.2026 15:44 UTC",
           "source": "Yahoo Finance"
         }
       ]
@@ -263,9 +263,9 @@
       "symbol": "NDA-FI.HE",
       "name": "Nordea",
       "exchange": "Nasdaq Helsinki",
-      "price": 16.22,
-      "change": 0.135,
-      "change_percent": 0.84,
+      "price": 16.23,
+      "change": 0.005,
+      "change_percent": 0.03,
       "currency": "EUR",
       "news": [
         {
@@ -288,9 +288,9 @@
       "symbol": "HAFNI.OL",
       "name": "Hafnia",
       "exchange": "Oslo Børs",
-      "price": 90.05,
-      "change": 3.0,
-      "change_percent": 3.45,
+      "price": 92.35,
+      "change": 2.3,
+      "change_percent": 2.55,
       "currency": "NOK",
       "news": [
         {
@@ -319,11 +319,11 @@
       "currency": "USD",
       "news": [
         {
-          "title": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
+          "title": "Galaxy Digital (GLXY) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnRBbENHdTZaczJ4WU93SVNFdDltNmllRmxnMkJQSWpubUpESEFBVEhxeTBPYTlka2lfdjdkbXg4YTBua3QxNGloek9kdHFXcnVtWERMMzFBWmU0RHpjekwydGVrVkV4ZW9GWVRQSEtwVzMxbWI3emNocTdudm5ZSFFrSE1PY0VnTkF3bzlZbUFka2VlT2Y2Qkh1Tzk?oc=5",
-          "published": "25.12.2026 11:44 UTC",
-          "source": "Yahoo Finance"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYnV1bUJwaTNfc0k4c1FVRzZqOU1CMnIxQ1pOS0tCTDRKeUs0NnNaQjFnTkl1YXhlTWR3SGxnS0U2b3RBc2ZiOHpsbWJIdlNBdHc?oc=5",
+          "published": "30.12.2026 09:39 UTC",
+          "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Why Is Galaxy Digital Stock Falling on Wednesday?",
