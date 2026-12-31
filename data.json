@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31T15:05:25.290872+00:00",
+  "updated_at": "2026-12-31T19:02:37.258073+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7297.24,
-      "change": -34.1997,
-      "change_percent": -0.47,
+      "price": 7238.19,
+      "change": -93.25,
+      "change_percent": -1.27,
       "currency": "pistetta"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
-      "price": 24588.57,
-      "change": -141.25,
-      "change_percent": -0.57,
+      "price": 24366.83,
+      "change": -362.9883,
+      "change_percent": -1.47,
       "currency": "pistetta"
     },
     {
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 50694.37,
-      "change": 756.168,
-      "change_percent": 1.51,
+      "price": 49126.13,
+      "change": -812.0742,
+      "change_percent": -1.63,
       "currency": "USD"
     }
   ],
@@ -39,16 +39,16 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
-      "price": 136.24,
-      "change": -0.43,
-      "change_percent": -0.31,
+      "price": 134.26,
+      "change": -2.415,
+      "change_percent": -1.77,
       "currency": "USD",
       "news": [
         {
-          "title": "META_TITLE_QUOTE",
+          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "published": "30.12.2026 19:04 UTC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
+          "published": "27.12.2026 23:30 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -71,23 +71,23 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "exchange": "NASDAQ",
-      "price": 459.49,
-      "change": -2.68,
-      "change_percent": -0.58,
+      "price": 454.99,
+      "change": -7.18,
+      "change_percent": -1.55,
       "currency": "USD",
       "news": [
         {
           "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "30.12.2026 13:00 UTC",
+          "published": "30.12.2026 17:22 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
           "title": "Microsoft (MSFT) Stock Quotes, Company News And Chart Analysis",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWhxeXNoQ3Riem4wdDhaZzA0SjA4bU1IVllkcEV4Y1V1eUFpTTV4Vllfb1VnSnBQV3k4VnBuUzlWb0dURDZ3V2pyQm83cUtuWU9FaFpSZEd0T1FQczZlNllPSFJVcUFKb1EyYUZVRW43UE9aMk1iOUtuOGc2UTk1QjA2QkFhXzh1YWhTSEF0ZW82LTdickFSY2ROeGIwelVjRHJqRA?oc=5",
-          "published": "24.12.2026 17:34 UTC",
+          "published": "30.12.2026 17:38 UTC",
           "source": "Investor's Business Daily"
         },
         {
@@ -103,31 +103,31 @@
       "symbol": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
-      "price": 338.84,
-      "change": -1.14,
-      "change_percent": -0.34,
+      "price": 336.42,
+      "change": -3.565,
+      "change_percent": -1.05,
       "currency": "USD",
       "news": [
         {
-          "title": "Apple Inc. (AAPL) stock price, news, quote and history",
+          "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUxLdFVNSjJfVjFOUm9UYmFBYUVBRmV5Q3FJU3lfblNtbVNvZjI4N1hEdlVtTnBMYWRCMi0wUTVTUGdxMUhDb0plLWlmcWdqMEE?oc=5",
-          "published": "29.12.2026 04:11 UTC",
-          "source": "Yahoo Finance Singapore"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5",
+          "published": "28.12.2026 20:49 UTC",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Apple Inc. $AAPL Stock Holdings Boosted by 49 Wealth Management LLC",
+          "title": "Jim Cramer Says Apple's 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFNEdU9Ybl9QeWVyem1YZDNMTTFUdjN6aDNSZjUxbGx4WXU0RU9vQ2t0T1JlekhkWGd6ZmI3NTdPcTBmTmJPdTllWTV6cExYMnVUd2YyRXBVaTNfT0I3SEtKQUkyUlFWSWFBQlR0TG80MDdiM2ppQW9SNUU3VmVfeWFYd2dIZHgzVzJhY3EwdlM2QmJhMlc3bXkwTXhYU2syWFdtYjhB?oc=5",
-          "published": "29.12.2026 01:19 UTC",
-          "source": "InsuranceNewsNet"
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZnh5M2NURVozYVM4bFNVLXo5SXFhOFlMOGMtN2E1ZkVpMjlzMVdrUC1BbXMxOEdldEgxbXdMQjlPZDJVQkhHZjVCakN0UVdKM0Jvb1Y3Nk5VMG1fdXNYWkFBTHRQdVJMaUdkTFR6Y0ZOYXVZWjU2cldPM2R2Q2MyTDBFdF9RakNwekJZdWJra29UVkZ1YUF0RlVrbXBBY2pvdlFvWlY0QXJMdk9DQU1vYkp0d1NoWGNVTG9sVW45LVg0SzB6TmNEWUltd1oxWGtSVlBVYlpPbmlxRFh2YndVUTl1WQ?oc=5",
+          "published": "31.12.2026 14:47 UTC",
+          "source": "24/7 Wall St."
         },
         {
-          "title": "Apple stock leads Mag 7 this year, but $345 level stands in the way (AAPL)",
+          "title": "Apple Stock Price Forecast. Should You Buy AAPL?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEFBMU84MDlFRlFPczBwMGNHaFJIZlFYbFNQYy1LQWZkUG02RW5GUmw3Rjdyem1odXozazJBT2pGd0FSeGUyTmNVMHg1Y0kwdmFCaU85b2E4RGNUT2VqZUc1T2MyenBDT3lxXzBuUDNZQkN3R3RzTnVzNWxyaDl2cGxvVHhyUUQ1TGxoWWJBVFk0VHFXMFJrQWdFclk0QlNwRXJXYV9n?oc=5",
-          "published": "30.12.2026 17:28 UTC",
-          "source": "Seeking Alpha"
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VbENZRW0tMHdrVVp0RTNab2E1c05HeC1Ca3EzUmw2bHp0NGJzMG9RNG9kQ0FxaFlSU2wzbzJoR3JKQmZtbjVBUQ?oc=5",
+          "published": "29.12.2026 08:00 UTC",
+          "source": "StockInvest.us"
         }
       ]
     },
@@ -135,9 +135,9 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
-      "price": 269.61,
-      "change": -2.23,
-      "change_percent": -0.82,
+      "price": 268.59,
+      "change": -3.25,
+      "change_percent": -1.2,
       "currency": "USD",
       "news": [
         {
@@ -167,9 +167,9 @@
       "symbol": "GOOGL",
       "name": "Alphabet",
       "exchange": "NASDAQ",
-      "price": 280.94,
-      "change": -1.11,
-      "change_percent": -0.39,
+      "price": 279.05,
+      "change": -3.0,
+      "change_percent": -1.06,
       "currency": "USD",
       "news": [
         {
@@ -187,11 +187,11 @@
           "source": "Nasdaq"
         },
         {
-          "title": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack",
+          "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
-          "published": "29.12.2026 16:37 UTC",
-          "source": "Investor's Business Daily"
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaTJWUlZkb3czRk5nOE0ybnJZQ0ZoRzZTMURwUzk5RkptNWdsX3hqcTIwMnNHU2p0eE5LY2JJUmg3VU9qeW9pM2hZaElKRVBUbWFjaUNsdmdyVnFyYnRURHNfNV9UdDhFb18tMmh1NXYtT3htTF9tdHNKNGFSRHp4NXBEUV9Yc2wwenNoRV9xMEdqWVNPTmRUajVETDdNMm1JZTBYUjZlSEszbVJqOXE2b3piNE9pNldBU3U1WVAySVVPN1Y3R0NpbG4xaWd2SGliZG4xbGNaQWJyZF9mc0RYcXkzTjY3V1dCdkxFTG50OHMxYzVQX3REa1FFcEV4V3pXcmxaaXZCaUR6a0tUa0tHNXFqMzVTS2VQcmg4elg0TUJQcGdELUpZclJMN0taRGlaYVp2NA?oc=5",
+          "published": "30.12.2026 16:45 UTC",
+          "source": "The Motley Fool"
         }
       ]
     },
@@ -199,31 +199,31 @@
       "symbol": "IREN",
       "name": "IREN",
       "exchange": "NASDAQ",
-      "price": 12.9,
-      "change": -0.145,
-      "change_percent": -1.11,
+      "price": 12.41,
+      "change": -0.625,
+      "change_percent": -4.79,
       "currency": "USD",
       "news": [
+        {
+          "title": "IREN Limited (IREN) stock price, news, quote and history",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wOGNBVEtpVy1BWm1pejVnVU8zVXJsa2gwT1pJMHhnNHNLa25waUxVSmpGMWRxZGplYWdPZlRfOWlobWhHVFZ2VF9Hck81MlJCMlE?oc=5",
+          "published": "29.12.2026 15:15 UTC",
+          "source": "Yahoo Finance UK"
+        },
         {
           "title": "IREN Stock Quote Price and Forecast",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdDVXV1JwY0tfU2Rwajd5dWdoUFNQYWUzbGhtTDlwWnFOMGI5Q3dMT2xkZUx1a1c3QzhsMmNfQUZQX1ozYWp5T3FkOGlBMDlf?oc=5",
-          "published": "31.12.2026 08:37 UTC",
+          "published": "30.12.2026 17:05 UTC",
           "source": "CNN"
         },
         {
-          "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+          "title": "Will Iren Ever Return to Its All-Time High?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUVOd0lLVHJiemVEcG16Y0xJYUV2ajNwVG9TX0xQc3BBRElGMHVhNlExS1gybEtnd0tqSzVWeFBydkxwcEFtUUZraC1ZSGNUVW9seTdMenh1YkVyUFJQaTUydUtudTA2WkVFSnFvYnBmeFZvYUVPaGVHOU5CQWpLc0pGZ1ZIX2lZOEpYMFdXVUI3cnhNQVZHYQ?oc=5",
-          "published": "25.12.2026 11:41 UTC",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVW1MeElaMGRESUNkczNUZVpITEZlZVR3eWdxZzZEa1VNNVVTdHdzclpIS1hSdXo2ZGdoVm1UQ2FCbElsY19HVVdGeVJsOTFJSmpnRHliN0lTMnJWZDV1SW9sR2tGTFlFQkVtal9qbVhiMHZMNHVxNjl4Y3R6N0p0YWFKOHlFQmNxcndjODhGWnB6UXVUWEkxZkUtQWdGazk2X1RZMjR0dEtLSUZYSXd0c1NybmlPUTZpdVRXM2NXZXRpbjdjdmxydmx1UkJnN0tRcmdzemRCdjFvWUNX?oc=5",
-          "published": "24.12.2026 17:53 UTC",
-          "source": "24/7 Wall St."
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc012Q09xOEdZcTdPSDJYemlWbkMxTXlfcjZRSi05Tm1ILTIyZ2tNbDZfaThtWldxWDVJY0lIam9kOFBWZ3F5SHVKVDNfb3B6d0hhaEVMckh0d1ZoWnFERGNTSGVhblZOUU5IY2xhbUtia2NtWjNyeEh5RHNDQURfQUlXd3M0czVGX2lkQ0hn?oc=5",
+          "published": "29.12.2026 02:30 UTC",
+          "source": "The Motley Fool"
         }
       ]
     },
@@ -231,9 +231,9 @@
       "symbol": "ANT",
       "name": "Anthropic",
       "exchange": "NASDAQ",
-      "price": 146.55,
-      "change": -6.82,
-      "change_percent": -4.45,
+      "price": 144.21,
+      "change": -9.155,
+      "change_percent": -5.97,
       "currency": "USD",
       "news": [
         {
@@ -244,18 +244,18 @@
           "source": "Nasdaq"
         },
         {
+          "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+          "published": "31.12.2026 15:51 UTC",
+          "source": "Yahoo Finance"
+        },
+        {
           "title": "Should You Buy Anthropic Stock Before Jan. 5?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkR2Qi15MmFXZlFnNTBiNGhsbDAwMzNNU0ZSYXVTUF9yaVA1cjhwanVGS2RPRXVXU1Q2TVdrbVZuZHF2dU9McXgwR0lkckRWNTdJaVpybkEtMTQtWlV5Z1VlSGtqekhGOS1xYkRsQURZVzFRVEZBYlZfZ3NRdmxhNWljaEN1QlNldjNGUjBxaw?oc=5",
           "published": "30.12.2026 11:37 UTC",
           "source": "The Motley Fool"
-        },
-        {
-          "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjRRbm5aVVVlck5HbWI4SFh0MmRNdnliR2RQSWNLNHEtLUtwbUhmaXctYWJaaEp5UzVERzNmTkNaRExJY0lwWXFST2toQjRlTzNNamNYYV9EcTNILW1aNlFQQXYwdWFhaTVOVHBXY3k0TWtaR09QSENTSVlEQlk5V24xbEJKMExLVGM3dWQ2WmxrZS1VM3ZFVy1IYlFNU09UaVpBdnJQR1dSN2dOSnZlRnkyQ25Ob2F0ZlhYRUJDN1BGZnZuVElKU3JR?oc=5",
-          "published": "28.12.2026 15:44 UTC",
-          "source": "Yahoo Finance"
         }
       ]
     },
@@ -313,9 +313,9 @@
       "symbol": "GLXY",
       "name": "Galaxy Digital",
       "exchange": "NASDAQ",
-      "price": 9.38,
-      "change": -0.025,
-      "change_percent": -0.27,
+      "price": 9.06,
+      "change": -0.335,
+      "change_percent": -3.56,
       "currency": "USD",
       "news": [
         {
