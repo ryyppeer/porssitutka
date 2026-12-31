@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31T11:00:43.451378+00:00",
+  "updated_at": "2026-12-31T15:05:25.290872+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7331.44,
-      "change": -61.96,
-      "change_percent": -0.84,
+      "price": 7297.24,
+      "change": -34.1997,
+      "change_percent": -0.47,
       "currency": "pistetta"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
-      "price": 24729.82,
-      "change": -206.5098,
-      "change_percent": -0.83,
+      "price": 24588.57,
+      "change": -141.25,
+      "change_percent": -0.57,
       "currency": "pistetta"
     },
     {
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 50805.02,
-      "change": 866.8164,
-      "change_percent": 1.74,
+      "price": 50694.37,
+      "change": 756.168,
+      "change_percent": 1.51,
       "currency": "USD"
     }
   ],
@@ -39,16 +39,16 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
-      "price": 136.67,
-      "change": -3.44,
-      "change_percent": -2.46,
+      "price": 136.24,
+      "change": -0.43,
+      "change_percent": -0.31,
       "currency": "USD",
       "news": [
         {
           "title": "META_TITLE_QUOTE",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "published": "30.12.2026 15:03 UTC",
+          "published": "30.12.2026 19:04 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -71,16 +71,16 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "exchange": "NASDAQ",
-      "price": 462.17,
-      "change": 0.33,
-      "change_percent": 0.07,
+      "price": 459.49,
+      "change": -2.68,
+      "change_percent": -0.58,
       "currency": "USD",
       "news": [
         {
           "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "30.12.2026 06:48 UTC",
+          "published": "30.12.2026 13:00 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -103,9 +103,9 @@
       "symbol": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
-      "price": 339.98,
-      "change": -3.42,
-      "change_percent": -1.0,
+      "price": 338.84,
+      "change": -1.14,
+      "change_percent": -0.34,
       "currency": "USD",
       "news": [
         {
@@ -123,10 +123,10 @@
           "source": "InsuranceNewsNet"
         },
         {
-          "title": "Apple: Tactical Short, Long-Term Hold (NASDAQ:AAPL)",
+          "title": "Apple stock leads Mag 7 this year, but $345 level stands in the way (AAPL)",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOakg1WnhsZlA2UlhDMGFiYTN4M2JwQzZ4cUZtbGxVcEV6TDJSSVdxSm5vVlp3cl9FaVhSQTBXYnNCbGNTTzh2d3VxUXRhRUdja2wzWjAyb1hiYVJZQ3ZRU1pIWENFSHlPQWlsOXJ6Nl9DZk1jemc4YzUtMTRCc3VyOVFR?oc=5",
-          "published": "30.12.2026 14:05 UTC",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEFBMU84MDlFRlFPczBwMGNHaFJIZlFYbFNQYy1LQWZkUG02RW5GUmw3Rjdyem1odXozazJBT2pGd0FSeGUyTmNVMHg1Y0kwdmFCaU85b2E4RGNUT2VqZUc1T2MyenBDT3lxXzBuUDNZQkN3R3RzTnVzNWxyaDl2cGxvVHhyUUQ1TGxoWWJBVFk0VHFXMFJrQWdFclk0QlNwRXJXYV9n?oc=5",
+          "published": "30.12.2026 17:28 UTC",
           "source": "Seeking Alpha"
         }
       ]
@@ -135,24 +135,24 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
-      "price": 271.84,
-      "change": -2.15,
-      "change_percent": -0.78,
+      "price": 269.61,
+      "change": -2.23,
+      "change_percent": -0.82,
       "currency": "USD",
       "news": [
+        {
+          "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEV2ck4tdmdtRWFfOXFJX0NuQzRvYTRaWGFieXVDQ2FCQ0laQ1plMURlcFhOSHlmdFh4R3RsOHdqRHBzdVd1dnZ1U0lqb2lWMVowMjVHU2trU0ZoS3dQRFdIRFdDWFRKRXFUVjhzVlpZRmNVS2hyR1RhT1FNTWo3MEJOMVA2Rm55VF9aT2ZVdVJuMENNX2tRSFFn?oc=5",
+          "published": "31.12.2026 12:10 UTC",
+          "source": "Yahoo Finance"
+        },
         {
           "title": "Amazon's Chip Business Is Becoming a Moat of Its Own",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0xySUtvYWk2b0JRUGNvTTlrNURyQnFLcGZBVEYzTTZreU43NE13Q3hzbmpsQWg1OFZzd1hudzRheHdBY190NHJNMk9VamNwLTcyVzJqd3JrR29LUFFMcXFzLU1HSGlzRG1NNWc1RlRHNFphN215YjgtS2U2aUJTQw?oc=5",
           "published": "26.12.2026 15:20 UTC",
           "source": "Nasdaq"
-        },
-        {
-          "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTTZNMzVham1sYmpBNXdIRnFRTlJYZTNUbmpOUXFTWUgtMlpGMG1hemxpaDd2Q2JuYURVOE1YVUMzeDVvcWYyQkkzY0ktLWxuNzNadlU3TnpuRzFObFhwVHBhTHZwMWVhQ213RlE2eWR4VGpKa1Y4U3BudmVwUDdGckNXSDVRbVpXREw2MEJVanNaOHZWcHRR?oc=5",
-          "published": "24.12.2026 13:08 UTC",
-          "source": "Yahoo Finance"
         },
         {
           "title": "Amazon(AMZN) Stock Price Today | Quotes & News",
@@ -167,9 +167,9 @@
       "symbol": "GOOGL",
       "name": "Alphabet",
       "exchange": "NASDAQ",
-      "price": 282.05,
-      "change": -3.5,
-      "change_percent": -1.23,
+      "price": 280.94,
+      "change": -1.11,
+      "change_percent": -0.39,
       "currency": "USD",
       "news": [
         {
@@ -199,9 +199,9 @@
       "symbol": "IREN",
       "name": "IREN",
       "exchange": "NASDAQ",
-      "price": 13.04,
-      "change": -1.08,
-      "change_percent": -7.65,
+      "price": 12.9,
+      "change": -0.145,
+      "change_percent": -1.11,
       "currency": "USD",
       "news": [
         {
@@ -219,11 +219,11 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Will Iren Ever Return to Its All-Time High?",
+          "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc012Q09xOEdZcTdPSDJYemlWbkMxTXlfcjZRSi05Tm1ILTIyZ2tNbDZfaThtWldxWDVJY0lIam9kOFBWZ3F5SHVKVDNfb3B6d0hhaEVMckh0d1ZoWnFERGNTSGVhblZOUU5IY2xhbUtia2NtWjNyeEh5RHNDQURfQUlXd3M0czVGX2lkQ0hn?oc=5",
-          "published": "29.12.2026 02:30 UTC",
-          "source": "The Motley Fool"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVW1MeElaMGRESUNkczNUZVpITEZlZVR3eWdxZzZEa1VNNVVTdHdzclpIS1hSdXo2ZGdoVm1UQ2FCbElsY19HVVdGeVJsOTFJSmpnRHliN0lTMnJWZDV1SW9sR2tGTFlFQkVtal9qbVhiMHZMNHVxNjl4Y3R6N0p0YWFKOHlFQmNxcndjODhGWnB6UXVUWEkxZkUtQWdGazk2X1RZMjR0dEtLSUZYSXd0c1NybmlPUTZpdVRXM2NXZXRpbjdjdmxydmx1UkJnN0tRcmdzemRCdjFvWUNX?oc=5",
+          "published": "24.12.2026 17:53 UTC",
+          "source": "24/7 Wall St."
         }
       ]
     },
@@ -231,9 +231,9 @@
       "symbol": "ANT",
       "name": "Anthropic",
       "exchange": "NASDAQ",
-      "price": 153.37,
-      "change": 3.03,
-      "change_percent": 2.02,
+      "price": 146.55,
+      "change": -6.82,
+      "change_percent": -4.45,
       "currency": "USD",
       "news": [
         {
@@ -313,16 +313,16 @@
       "symbol": "GLXY",
       "name": "Galaxy Digital",
       "exchange": "NASDAQ",
-      "price": 9.4,
-      "change": -0.58,
-      "change_percent": -5.81,
+      "price": 9.38,
+      "change": -0.025,
+      "change_percent": -0.27,
       "currency": "USD",
       "news": [
         {
           "title": "Galaxy Digital (GLXY) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYnV1bUJwaTNfc0k4c1FVRzZqOU1CMnIxQ1pOS0tCTDRKeUs0NnNaQjFnTkl1YXhlTWR3SGxnS0U2b3RBc2ZiOHpsbWJIdlNBdHc?oc=5",
-          "published": "30.12.2026 09:39 UTC",
+          "published": "30.12.2026 14:39 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
