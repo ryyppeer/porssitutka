@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31T19:02:37.258073+00:00",
+  "updated_at": "2026-12-31T22:53:17.051611+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7238.19,
-      "change": -93.25,
-      "change_percent": -1.27,
+      "price": 7265.61,
+      "change": -65.8301,
+      "change_percent": -0.9,
       "currency": "pistetta"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
-      "price": 24366.83,
-      "change": -362.9883,
-      "change_percent": -1.47,
+      "price": 24493.17,
+      "change": -236.6523,
+      "change_percent": -0.96,
       "currency": "pistetta"
     },
     {
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49126.13,
-      "change": -812.0742,
-      "change_percent": -1.63,
+      "price": 49558.89,
+      "change": -379.3125,
+      "change_percent": -0.76,
       "currency": "USD"
     }
   ],
@@ -39,16 +39,16 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "exchange": "NASDAQ",
-      "price": 134.26,
-      "change": -2.415,
-      "change_percent": -1.77,
+      "price": 134.85,
+      "change": -1.82,
+      "change_percent": -1.33,
       "currency": "USD",
       "news": [
         {
-          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+          "title": "META_TITLE_QUOTE",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
-          "published": "27.12.2026 23:30 UTC",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+          "published": "30.12.2026 22:17 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -71,16 +71,16 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "exchange": "NASDAQ",
-      "price": 454.99,
-      "change": -7.18,
-      "change_percent": -1.55,
+      "price": 457.31,
+      "change": -4.86,
+      "change_percent": -1.05,
       "currency": "USD",
       "news": [
         {
           "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "30.12.2026 17:22 UTC",
+          "published": "30.12.2026 20:19 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -103,9 +103,9 @@
       "symbol": "AAPL",
       "name": "Apple",
       "exchange": "NASDAQ",
-      "price": 336.42,
-      "change": -3.565,
-      "change_percent": -1.05,
+      "price": 337.33,
+      "change": -2.65,
+      "change_percent": -0.78,
       "currency": "USD",
       "news": [
         {
@@ -135,9 +135,9 @@
       "symbol": "AMZN",
       "name": "Amazon",
       "exchange": "NASDAQ",
-      "price": 268.59,
-      "change": -3.25,
-      "change_percent": -1.2,
+      "price": 270.02,
+      "change": -1.82,
+      "change_percent": -0.67,
       "currency": "USD",
       "news": [
         {
@@ -167,24 +167,17 @@
       "symbol": "GOOGL",
       "name": "Alphabet",
       "exchange": "NASDAQ",
-      "price": 279.05,
-      "change": -3.0,
-      "change_percent": -1.06,
+      "price": 281.25,
+      "change": -0.8,
+      "change_percent": -0.28,
       "currency": "USD",
       "news": [
         {
-          "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+          "title": "Alphabet (GOOGL) Stock May Be 43% Undervalued After Gemini Cyberattack",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2VWYUpnSUpUYWt2MjhBeGQwZkNrT1JEcktUYnpYdnJTbGtlRk5Rdy12bWZRekZlWnNfQmVnbGc3V1NTaDR3dHI1VUdDYkJ4RElxbDc2OHNzQklBdkxQMVBuUVB5ZGx6cHRLakZuWThxV0hGWmZtV2pveGtwcWNUMWxuTHN3WXVXbTc2QTg5MzB5U0Nna05aNlItUVphTTNpV1RB?oc=5",
-          "published": "24.12.2026 21:45 UTC",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXN2ZjR0MzdxejJtNE1JR1NScHNVaDZaYTVIWkNFT0VsRVptaFNVdFgyUGo2UzJTMEQxVERoVzdac09aQmtJdUVGZTM0dDlhbmpLaEFEWVdqUjdIOTVMVVFabWEwdmw5NV9QSTlMcjlONUhqdGV4ZmVSalVWY1lHNFYzQmU2Y0hYQ2Z3MF84MGFZSzFZQkpz?oc=5",
+          "published": "31.12.2026 14:10 UTC",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSFJpUkVmSXRwOHFwOGd6VEZKdkM2T1hDU2JQOFdMNkFzNVNpeEw1ZEZPZU1HLUxseXlYTkdKWXFBU2U2MWtRZENkNEZOSlVnemxnR3pEZXU1b0UzQTFTRVQzdzQtaVIyRDRadUVqbGpwOFJ4azA0UUtWLWJFdm9BdU5adzVXQQ?oc=5",
-          "published": "27.12.2026 13:22 UTC",
-          "source": "Nasdaq"
         },
         {
           "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
@@ -192,6 +185,13 @@
           "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaTJWUlZkb3czRk5nOE0ybnJZQ0ZoRzZTMURwUzk5RkptNWdsX3hqcTIwMnNHU2p0eE5LY2JJUmg3VU9qeW9pM2hZaElKRVBUbWFjaUNsdmdyVnFyYnRURHNfNV9UdDhFb18tMmh1NXYtT3htTF9tdHNKNGFSRHp4NXBEUV9Yc2wwenNoRV9xMEdqWVNPTmRUajVETDdNMm1JZTBYUjZlSEszbVJqOXE2b3piNE9pNldBU3U1WVAySVVPN1Y3R0NpbG4xaWd2SGliZG4xbGNaQWJyZF9mc0RYcXkzTjY3V1dCdkxFTG50OHMxYzVQX3REa1FFcEV4V3pXcmxaaXZCaUR6a0tUa0tHNXFqMzVTS2VQcmg4elg0TUJQcGdELUpZclJMN0taRGlaYVp2NA?oc=5",
           "published": "30.12.2026 16:45 UTC",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm4zdUFDcjBVUmpWcV9OS1huQm1PUlE0cm5rOFc4SHpMWEl6R0hoR1dWNEd2ZUpybEI2MGkzY0hvMEN2NFJtVDR1N2h3U2dfcTk0ck9XbzVjYVVYd1pUMzRwdlA3TjB4WHJqWkVyTXc5cC0zVnM2NjRaY1ROTFVuVEluakJqVHhKcWdGTUFZbDJ2QWlrekRqS09TRUpkdjJLQ0RDMVdVSEJIYjRjaW5ia24wMGRXSkQ2RGdfdzQ5QQ?oc=5",
+          "published": "28.12.2026 07:29 UTC",
+          "source": "Nasdaq"
         }
       ]
     },
@@ -199,9 +199,9 @@
       "symbol": "IREN",
       "name": "IREN",
       "exchange": "NASDAQ",
-      "price": 12.41,
-      "change": -0.625,
-      "change_percent": -4.79,
+      "price": 12.63,
+      "change": -0.41,
+      "change_percent": -3.14,
       "currency": "USD",
       "news": [
         {
@@ -231,9 +231,9 @@
       "symbol": "ANT",
       "name": "Anthropic",
       "exchange": "NASDAQ",
-      "price": 144.21,
-      "change": -9.155,
-      "change_percent": -5.97,
+      "price": 144.7,
+      "change": -8.67,
+      "change_percent": -5.65,
       "currency": "USD",
       "news": [
         {
@@ -244,18 +244,18 @@
           "source": "Nasdaq"
         },
         {
-          "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
-          "published": "31.12.2026 15:51 UTC",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Should You Buy Anthropic Stock Before Jan. 5?",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkR2Qi15MmFXZlFnNTBiNGhsbDAwMzNNU0ZSYXVTUF9yaVA1cjhwanVGS2RPRXVXU1Q2TVdrbVZuZHF2dU9McXgwR0lkckRWNTdJaVpybkEtMTQtWlV5Z1VlSGtqekhGOS1xYkRsQURZVzFRVEZBYlZfZ3NRdmxhNWljaEN1QlNldjNGUjBxaw?oc=5",
           "published": "30.12.2026 11:37 UTC",
           "source": "The Motley Fool"
+        },
+        {
+          "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
+          "published": "30.12.2026 02:11 UTC",
+          "source": "Yahoo Finance"
         }
       ]
     },
@@ -274,13 +274,6 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHBIdkV0bFVQMVZoY3RjNDdvTWxwVUV3WEpKS0RmaDlYWkZvUXNKMHVPSFMzNzZ3dlFRZm5PNURSU2gzdVM3WmJUcmd6U1VQUzRHWHhLSGlNOTlTSFczR2REbXFxTnVEZE53NTdPekprMEJHWWdvRmhCMDNBcGJKbGh2NXNtaG1mWUx4RGZhSk9qcERsdFlPdDFjWTRoXzh1?oc=5",
           "published": "30.12.2026 20:06 UTC",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Nokia Oyj (NOKIA.HE) stock price, news, quote and history",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52ald0VTRsZWRoSWpIcThaMm1qaGNaWlVmWTJhcEl4OTZreTVCSWhDbGlRc1pFcGdZM1lqdjRGRHJ1ckNScDRGNmNKQ3VnVEVPMzhMcW5xUQ?oc=5",
-          "published": "29.12.2026 13:06 UTC",
-          "source": "Yahoo Finance Singapore"
         }
       ]
     },
@@ -313,17 +306,17 @@
       "symbol": "GLXY",
       "name": "Galaxy Digital",
       "exchange": "NASDAQ",
-      "price": 9.06,
-      "change": -0.335,
-      "change_percent": -3.56,
+      "price": 9.2,
+      "change": -0.2,
+      "change_percent": -2.13,
       "currency": "USD",
       "news": [
         {
-          "title": "Galaxy Digital (GLXY) Stock Price, News, Quote & History",
+          "title": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYnV1bUJwaTNfc0k4c1FVRzZqOU1CMnIxQ1pOS0tCTDRKeUs0NnNaQjFnTkl1YXhlTWR3SGxnS0U2b3RBc2ZiOHpsbWJIdlNBdHc?oc=5",
-          "published": "30.12.2026 14:39 UTC",
-          "source": "Yahoo! Finance Canada"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdnRBbENHdTZaczJ4WU93SVNFdDltNmllRmxnMkJQSWpubUpESEFBVEhxeTBPYTlka2lfdjdkbXg4YTBua3QxNGloek9kdHFXcnVtWERMMzFBWmU0RHpjekwydGVrVkV4ZW9GWVRQSEtwVzMxbWI3emNocTdudm5ZSFFrSE1PY0VnTkF3bzlZbUFka2VlT2Y2Qkh1Tzk?oc=5",
+          "published": "25.12.2026 11:44 UTC",
+          "source": "Yahoo Finance"
         },
         {
           "title": "Why Is Galaxy Digital Stock Falling on Wednesday?",
