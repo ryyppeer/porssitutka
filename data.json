@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:33:02.751212+00:00",
+  "updated_at": "2027-01-01T11:00:02.533360+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49275.55,
-      "change": -47.6367,
-      "change_percent": -0.1,
+      "price": 49525.97,
+      "change": 202.7812,
+      "change_percent": 0.41,
       "currency": "USD"
     }
   ],
@@ -48,7 +48,7 @@
           "title": "META_TITLE_QUOTE",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "published": "31.12.2026 07:20 UTC",
+          "published": "01.01.2027 08:28 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -141,13 +141,6 @@
       "currency": "USD",
       "news": [
         {
-          "title": "AMZN Stock Quote Price and Forecast",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tdHJKMDN3STJwc2Y4eFFtWHI0VkFfWFhrWk56MGRaNXlLTDFXeDRqdmJBc2UyZno1MlRMZ1NFdFhsZUFoMWNSMEJpZHBHTlhz?oc=5",
-          "published": "29.12.2026 21:17 UTC",
-          "source": "CNN"
-        },
-        {
           "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEV2ck4tdmdtRWFfOXFJX0NuQzRvYTRaWGFieXVDQ2FCQ0laQ1plMURlcFhOSHlmdFh4R3RsOHdqRHBzdVd1dnZ1U0lqb2lWMVowMjVHU2trU0ZoS3dQRFdIRFdDWFRKRXFUVjhzVlpZRmNVS2hyR1RhT1FNTWo3MEJOMVA2Rm55VF9aT2ZVdVJuMENNX2tRSFFn?oc=5",
@@ -160,6 +153,13 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0xySUtvYWk2b0JRUGNvTTlrNURyQnFLcGZBVEYzTTZreU43NE13Q3hzbmpsQWg1OFZzd1hudzRheHdBY190NHJNMk9VamNwLTcyVzJqd3JrR29LUFFMcXFzLU1HSGlzRG1NNWc1RlRHNFphN215YjgtS2U2aUJTQw?oc=5",
           "published": "26.12.2026 15:20 UTC",
           "source": "Nasdaq"
+        },
+        {
+          "title": "Amazon(AMZN) Stock Price Today | Quotes & News",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVmhRVjdvU1VjOUVnU3hFbEtuZlp3RE9hQTZYZkJzazk5ZlU1dWFIbDlkR1pNRFdCZ2JLR0JUU0dhQWdBNWxDOGZGN2dndkRLdHZRdHVWdEJ1Z20zNHczOFljTlJ0ckVZSEswVzBmQU9uR3NzaTNhejlhdVZxaUlnZlA3bnNEU2lZZmRJeERyNW1XN3lSRlQ3SFo2VFdpMHFlNmswRXUzaVhwZm9lQVpNVlBWR3BpY0VUTGY3TXE2dlpUS2NIRElySjk0amVmb3ROcHVDWERteS1mWC1sTld5QlpYN1VsM2VrZEF2Z1JiVmhSOGE0RVBJS1IzSlptcXZNbGsyMXVic2E5aWdHTWFpS0I2ZVdUZFQwTUZ6LWVVOEF5STJnYnA5Z1RReGszU200V0E4?oc=5",
+          "published": "30.12.2026 20:03 UTC",
+          "source": "Moomoo"
         }
       ]
     },
@@ -294,13 +294,6 @@
       "currency": "NOK",
       "news": [
         {
-          "title": "Hafnia (OB:HAFNI) - Stock Analysis",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNGVERFlOZGpIcmpnTDloR1pNTnF3bnJiODVPa1I2akFlTkpVTUtsbHdfWkwzZ1ptU2hKT1laWTdDOGpaRVZ5ZXdpenVMbWNWUUVMSFZFbjdGSTRuRFpKZjN2Y3FrYTlwY0RyZ2VB?oc=5",
-          "published": "26.12.2026 08:00 UTC",
-          "source": "Simply Wall St"
-        },
-        {
           "title": "Hafnia Ltd Sets 2027 Financial Reporting Dates | HAFN SEC Filing - Form 6-K",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR1VQeTNsWFA0aGtTV3NmWngtVnhOQ1NCdjMzWnlKUl9GT3otM0EwS0VaX3EtR1ZFdnNweVBhMC1rRTR0RDRoOFFFQVpBY1ozamozZHdFd0h4ME9WQVVQTUo1Rmw4MGFCU0FCUGs1YUZDcXpmQjFSbGQ1U2g5ODd0ZWt2bjN4aXBzZ3BfNUNkdW05MWVDM0d5NHdPNThKLTIzV0JKbGFvUXBVdw?oc=5",
@@ -329,7 +322,7 @@
           "title": "Galaxy Digital (GLXY) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYnV1bUJwaTNfc0k4c1FVRzZqOU1CMnIxQ1pOS0tCTDRKeUs0NnNaQjFnTkl1YXhlTWR3SGxnS0U2b3RBc2ZiOHpsbWJIdlNBdHc?oc=5",
-          "published": "31.12.2026 00:38 UTC",
+          "published": "31.12.2026 05:45 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
