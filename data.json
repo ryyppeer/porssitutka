@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:05:56.046304+00:00",
+  "updated_at": "2027-01-01T22:51:52.953974+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 48903.02,
-      "change": -420.168,
-      "change_percent": -0.85,
+      "price": 47561.88,
+      "change": -1761.3086,
+      "change_percent": -3.57,
       "currency": "USD"
     }
   ],
@@ -45,10 +45,10 @@
       "currency": "USD",
       "news": [
         {
-          "title": "META_TITLE_QUOTE",
+          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "published": "31.12.2026 17:51 UTC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
+          "published": "27.12.2026 23:30 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -80,7 +80,7 @@
           "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "30.12.2026 12:55 UTC",
+          "published": "30.12.2026 19:07 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -109,10 +109,10 @@
       "currency": "USD",
       "news": [
         {
-          "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+          "title": "META_TITLE_QUOTE",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHhpaWd2VUdRRDU5dHhSdVFiTDVlaXNVeW9XSXJvdFJpZGdfWGZBSmZIWU05dEY3dDZyZGpHZVJoeWdiWTN6d1YySHVIbHR0bjJJclVmT2FwYzZ4b2Y4WVhkNEFrTU9rN2ZZODFSNTRFRDFaUTFzU3FDdndVSXIyVmk2RTJEQ2xNWS1DWGpWRWdFRmxfZ1otRDB4M3pyMms?oc=5",
-          "published": "28.12.2026 20:49 UTC",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
+          "published": "30.12.2026 22:05 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -187,11 +187,11 @@
           "source": "Barchart.com"
         },
         {
-          "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+          "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm4zdUFDcjBVUmpWcV9OS1huQm1PUlE0cm5rOFc4SHpMWEl6R0hoR1dWNEd2ZUpybEI2MGkzY0hvMEN2NFJtVDR1N2h3U2dfcTk0ck9XbzVjYVVYd1pUMzRwdlA3TjB4WHJqWkVyTXc5cC0zVnM2NjRaY1ROTFVuVEluakJqVHhKcWdGTUFZbDJ2QWlrekRqS09TRUpkdjJLQ0RDMVdVSEJIYjRjaW5ia24wMGRXSkQ2RGdfdzQ5QQ?oc=5",
-          "published": "28.12.2026 07:29 UTC",
-          "source": "Nasdaq"
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaTJWUlZkb3czRk5nOE0ybnJZQ0ZoRzZTMURwUzk5RkptNWdsX3hqcTIwMnNHU2p0eE5LY2JJUmg3VU9qeW9pM2hZaElKRVBUbWFjaUNsdmdyVnFyYnRURHNfNV9UdDhFb18tMmh1NXYtT3htTF9tdHNKNGFSRHp4NXBEUV9Yc2wwenNoRV9xMEdqWVNPTmRUajVETDdNMm1JZTBYUjZlSEszbVJqOXE2b3piNE9pNldBU3U1WVAySVVPN1Y3R0NpbG4xaWd2SGliZG4xbGNaQWJyZF9mc0RYcXkzTjY3V1dCdkxFTG50OHMxYzVQX3REa1FFcEV4V3pXcmxaaXZCaUR6a0tUa0tHNXFqMzVTS2VQcmg4elg0TUJQcGdELUpZclJMN0taRGlaYVp2NA?oc=5",
+          "published": "30.12.2026 16:45 UTC",
+          "source": "The Motley Fool"
         }
       ]
     },
@@ -219,11 +219,11 @@
           "source": "The Motley Fool"
         },
         {
-          "title": "Why is IREN stock rallying today?",
+          "title": "IREN Stock Drops After Report Says It’s Behind Microsoft’s AI Spending Delay, As Investors Turn To Earnings",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkxEeHIxWkU2NFBxdEZNRjdvNFk2SkoxVjVHbDZ0dWxKVTBwd1BsaUZGNTFheGl5dDktZDlCcmZCMmFMVU5hU0gydnUwcHh3LTlNRmpyMzZpVHZRMkY0WHNYTGhLVDVCbUszREg3M0pNYUVVVkIyWXdCTEowVFRMYzVRemVJRUFpQTZSNWRFMGZXR2ZtVnduY2x3?oc=5",
-          "published": "29.12.2026 15:07 UTC",
-          "source": "Investing.com"
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdzVtdy1LaG5xLTNHbU9hUlhJa2VkcjFWdW01aWhPcDRUSkp3X1FkdGtQQnAxSGRjYjRCbGpKa1cxYWdoQnBaM2J4V2NlMV94a3hoTkVqU0Q4M2xuNWp5OWtLNHZRdUhvcFkzcktvR0I1RnhoaFZ2MHBpTnNFamljYzRGVDRXNmlXVldld3JXU3pCS1VKa0c0Y3dCYnhWN0JSUFpNMWpIckRjNi1OaXB4WmVGaU9Fekd6VEU0eV9UbV9STDlMRXNlUGc0SDlUZTZXaTBtczBBdkdyRjA3MVM1RDJsdVBVLTl3TmZEUW1GamNaRGR5WTlBMzZZcWh4N1k?oc=5",
+          "published": "01.01.2027 13:21 UTC",
+          "source": "Stocktwits"
         }
       ]
     },
@@ -251,11 +251,11 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Is Anthropic Stock a Buy Before 2027?",
+          "title": "Anthropic’s January Unlocks Put a Billion Shares on the Calendar",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5",
-          "published": "27.12.2026 19:07 UTC",
-          "source": "The Motley Fool"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXU1WnQ3dnJNZ05XR1liVUs5YzlpOWJOZGhwMjY0Mm9CekQyRlZHYkFtMEZDVERWTmt3ZlBLazZWYXdHLWYyOTNjbTIySWdFbE1XSDV6Mk4xUnlYMnMwTHNIQ3N6OFdhMG9raGp4dGIxZk96MmhnNzhWRlFidVJLeDY0V0tMa0FBVzhJVjUxQXVZZEdsMVAxbU90YU4?oc=5",
+          "published": "28.12.2026 13:53 UTC",
+          "source": "Direxion"
         }
       ]
     },
@@ -276,18 +276,18 @@
           "source": "Yahoo! Finance Canada"
         },
         {
+          "title": "Nordea Bank Abp: Target Price Consensus and Analysts Recommendations | NDA FI | FI4000297767",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWtxdndOeWM0MjhqNDZBazA3Q3l5cHFTOTQ2aF9XQ3ZpdjlkUy1ObVlFU3NPNFB2a2hKWG02emw2RGZGbEhrd2pGYmkxLTBSR3VfWDdBZ2x5S2JwTjBXNEJ0dmlpZVRmVmdXdTFHam5HYkdUS3AwTVF5VUtKQ0NwanBiN3Y?oc=5",
+          "published": "30.12.2026 08:00 UTC",
+          "source": "www.marketscreener.com"
+        },
+        {
           "title": "What Norion Bank Shares Credit Facility Means For Shareholders",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHBIdkV0bFVQMVZoY3RjNDdvTWxwVUV3WEpKS0RmaDlYWkZvUXNKMHVPSFMzNzZ3dlFRZm5PNURSU2gzdVM3WmJUcmd6U1VQUzRHWHhLSGlNOTlTSFczR2REbXFxTnVEZE53NTdPekprMEJHWWdvRmhCMDNBcGJKbGh2NXNtaG1mWUx4RGZhSk9qcERsdFlPdDFjWTRoXzh1?oc=5",
           "published": "30.12.2026 20:06 UTC",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Nokia Corporation (NOKIA.HE) stock price, news, quote and history",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZT2hybEJ1SEoxZ1hRV2VBOGFNeWRRdlZha1I1UWMzZDRwaEt3QlZlajVxZ3d4aUFzZXotLVN3Q2JPd2V5YW9LNEpsZDcwZEphak9nQUhMVQ?oc=5",
-          "published": "30.12.2026 16:29 UTC",
-          "source": "Yahoo Finance UK"
         }
       ]
     },
@@ -321,16 +321,9 @@
         {
           "title": "Galaxy Digital (GLXY) stock price, news, quote and history",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VUzJKZFJSNThUeldGWFlPUGlBcDdOb1FWcVJrdV9nVTJYRm1QSExvTVJReTEweW5XWWpPeWFyTTV1Yms3Y0JLamR5SHhGZW8yNkE?oc=5",
-          "published": "31.12.2026 04:01 UTC",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "Galaxy Digital (GLXY) Stock Price, News, Quote & History",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYnV1bUJwaTNfc0k4c1FVRzZqOU1CMnIxQ1pOS0tCTDRKeUs0NnNaQjFnTkl1YXhlTWR3SGxnS0U2b3RBc2ZiOHpsbWJIdlNBdHc?oc=5",
-          "published": "31.12.2026 15:01 UTC",
-          "source": "Yahoo! Finance Canada"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3TzlyZmt5OVdQS3JMSlFJb1A3RGZIdUEzZmIzZXgzMmpzNzlTLUpXT09ieVZvcVNDMXBKNnQyUC1fWHVEYWFYcHh2UnJZbzZITGc?oc=5",
+          "published": "31.12.2026 20:21 UTC",
+          "source": "Yahoo Finance Singapore"
         },
         {
           "title": "Why Is Galaxy Digital Stock Falling on Wednesday?",
@@ -338,6 +331,13 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk9VZlRRT1lVa0l1SlJBaFBJTHNhM29wLUJtbm9FdzdKeVN0MHhfNWw4dWFRREJ1MHRvNjdLS3FPaVBvTDNhUVp4a1A5dHhrS05nUXlKTFdSYlE2QUdkaE05aHdQN1NYVGZzcDh6TzB4TGJsY0ZFRkJiZzlVeF9Kb0hjZnNfR1A2MEpLX2Y4Zjlyd0Z1R2YwYjFDeEt0Vnc2RHdQYUpzMmhaM09wQnc?oc=5",
           "published": "30.12.2026 18:40 UTC",
           "source": "Benzinga"
+        },
+        {
+          "title": "Why Is Galaxy Digital Stock Falling Monday?",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUM2WHF4LXpISzFRSndFdlktOTBXSnNpc3d0WHB2MnlJeEd0bzhlekgwdnhxYlpteDRYalNPeFhkMGVxTDdDSXdDOW0xejlOMVVvRTY1VUJEdmhSTFMwajZod3FXNTNJVTdjVGJpV2EyTmh1NzBKRWtfSWZZU2FLQWVOMHJRZFZQWUhuR2I4OXo4emVXb0N6ZnRCaWZVTU9CN0Rz?oc=5",
+          "published": "28.12.2026 13:56 UTC",
+          "source": "TradingView"
         }
       ]
     }
