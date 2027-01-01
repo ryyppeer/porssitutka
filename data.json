@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:00:02.533360+00:00",
+  "updated_at": "2027-01-01T15:03:12.445549+00:00",
   "indices": [
     {
       "symbol": "^GSPC",
@@ -28,9 +28,9 @@
     {
       "symbol": "BTC-USD",
       "name": "Bitcoin",
-      "price": 49525.97,
-      "change": 202.7812,
-      "change_percent": 0.41,
+      "price": 48903.29,
+      "change": -419.8984,
+      "change_percent": -0.85,
       "currency": "USD"
     }
   ],
@@ -45,10 +45,10 @@
       "currency": "USD",
       "news": [
         {
-          "title": "META_TITLE_QUOTE",
+          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-          "published": "01.01.2027 08:28 UTC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
+          "published": "27.12.2026 23:30 UTC",
           "source": "Yahoo Finance"
         },
         {
@@ -80,7 +80,7 @@
           "title": "Microsoft Corporation (MSFT) Stock Price, News, Quote & History",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOUNhWEIyM0RRVERRZVRjUWx6dFJ2N2tGYXBpVWl2RVI3MjM2b3kzVmtabzNDRjdGMGw2Z2hJSTB0S2Q5YWRWT1dab25WVERnZlE?oc=5",
-          "published": "30.12.2026 03:17 UTC",
+          "published": "30.12.2026 12:55 UTC",
           "source": "Yahoo! Finance Canada"
         },
         {
@@ -148,18 +148,18 @@
           "source": "Yahoo Finance"
         },
         {
+          "title": "Amazon.Com Inc (AMZN) Stock Price and Data",
+          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpemVOOTNqMjU5LXluNW1PakI2Q01ncWRhOGl3enJjQkVrRklTenpSOXg5cmFVWng3NFNoS0hrVk54ZlNQSWZPb0YzUlA5c2paU2J1LWRMaGN0d3FodHB0U0VOSVp5emxh?oc=5",
+          "published": "31.12.2026 21:15 UTC",
+          "source": "Business Insider"
+        },
+        {
           "title": "Amazon's Chip Business Is Becoming a Moat of Its Own",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0xySUtvYWk2b0JRUGNvTTlrNURyQnFLcGZBVEYzTTZreU43NE13Q3hzbmpsQWg1OFZzd1hudzRheHdBY190NHJNMk9VamNwLTcyVzJqd3JrR29LUFFMcXFzLU1HSGlzRG1NNWc1RlRHNFphN215YjgtS2U2aUJTQw?oc=5",
           "published": "26.12.2026 15:20 UTC",
           "source": "Nasdaq"
-        },
-        {
-          "title": "Amazon(AMZN) Stock Price Today | Quotes & News",
-          "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVmhRVjdvU1VjOUVnU3hFbEtuZlp3RE9hQTZYZkJzazk5ZlU1dWFIbDlkR1pNRFdCZ2JLR0JUU0dhQWdBNWxDOGZGN2dndkRLdHZRdHVWdEJ1Z20zNHczOFljTlJ0ckVZSEswVzBmQU9uR3NzaTNhejlhdVZxaUlnZlA3bnNEU2lZZmRJeERyNW1XN3lSRlQ3SFo2VFdpMHFlNmswRXUzaVhwZm9lQVpNVlBWR3BpY0VUTGY3TXE2dlpUS2NIRElySjk0amVmb3ROcHVDWERteS1mWC1sTld5QlpYN1VsM2VrZEF2Z1JiVmhSOGE0RVBJS1IzSlptcXZNbGsyMXVic2E5aWdHTWFpS0I2ZVdUZFQwTUZ6LWVVOEF5STJnYnA5Z1RReGszU200V0E4?oc=5",
-          "published": "30.12.2026 20:03 UTC",
-          "source": "Moomoo"
         }
       ]
     },
@@ -279,7 +279,7 @@
           "title": "Nokia Corporation (NOKIA.HE) stock price, news, quote and history",
           "summary": "Artikkelin sisaltoa ei saatu luettua. Avaa alkuperainen uutinen otsikosta.",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZT2hybEJ1SEoxZ1hRV2VBOGFNeWRRdlZha1I1UWMzZDRwaEt3QlZlajVxZ3d4aUFzZXotLVN3Q2JPd2V5YW9LNEpsZDcwZEphak9nQUhMVQ?oc=5",
-          "published": "30.12.2026 19:10 UTC",
+          "published": "30.12.2026 16:29 UTC",
           "source": "Yahoo Finance UK"
         }
       ]
